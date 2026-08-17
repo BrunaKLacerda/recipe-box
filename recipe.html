@@ -5,26 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recipe box</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="A collection of favorite vegetarian recipes, high in protein.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-
-<main class="wrap-narrow">
-  <a class="backlink" href="index.html">← All recipes</a>
-  <article id="recipe">
-    <p class="status">Loading…</p>
-  </article>
+<div class="wrap-narrow">
+  <div class="head-inner">
+    <a class="backlink" href="index.html" id="ui-back">← All recipes</a>
+    <button type="button" class="lang-toggle" id="lang-toggle">Português</button>
+  </div>
+</div>
+<main class="wrap-narrow" id="recipe">
+  <p class="status">Loading…</p>
 </main>
-
 <footer class="site-foot">
   <div class="wrap-narrow">
-    <p>Nutrition figures are approximate.</p>
+    <p id="ui-foot">Nutrition figures are approximate.</p>
   </div>
 </footer>
-
 <script src="assets/app.js"></script>
 </body>
 </html>
