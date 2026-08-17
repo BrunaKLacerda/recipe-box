@@ -1,0 +1,79 @@
+{
+  "id": "potato-broccoli-medallions",
+  "title": "Potato & Broccoli Medallions",
+  "kicker": "Snack, make-ahead",
+  "lede": "Boiled potato and broccoli smushed together with four kinds of allium and enough cheese to bind them. No egg, no breadcrumb — the potato starch does the work. Bite-sized and better the second day.",
+  "tags": ["snack", "vegetarian", "meal prep"],
+  "servings": 18,
+  "serving_label": "medallions",
+  "time": "45 min",
+  "keeps": "4 days",
+  "nutrition": {
+    "Calories": "~65",
+    "Protein": "2.5 g",
+    "Carbs": "7 g",
+    "Fiber": "1.5 g",
+    "Fat": "3 g",
+    "Per": "1 medallion"
+  },
+  "ingredients": [
+    {
+      "group": "",
+      "items": [
+        { "qty": "10–12", "item": "baby potatoes, peeled" },
+        { "qty": "3 cups", "item": "broccoli florets" },
+        { "qty": "½ cup", "item": "shredded mozzarella" },
+        { "qty": "½ cup", "item": "shredded swiss" },
+        { "qty": "1", "item": "small onion, finely diced" },
+        { "qty": "4–5", "item": "scallions, thinly sliced" },
+        { "qty": "1", "item": "small leek, white and light green parts, thinly sliced" },
+        { "qty": "3–4", "item": "garlic cloves, minced" },
+        { "qty": "¼ cup", "item": "cilantro, chopped" },
+        { "qty": "1 tsp", "item": "paprika" },
+        { "qty": "—", "item": "salt, to taste" },
+        { "qty": "—", "item": "olive oil, for the pan" }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "title": "Heat the oven",
+      "text": "425°F. Line a sheet pan with parchment."
+    },
+    {
+      "title": "Boil the potatoes",
+      "text": "Peeled, in well-salted water, until a fork slides in with no resistance. Undercooked potato won't smush smoothly and leaves lumps that break the medallions apart at the flip."
+    },
+    {
+      "title": "Boil the broccoli",
+      "text": "Until soft enough to smush — further than you'd normally take broccoli. Drain both well and let the steam escape for a few minutes. Wet mixture won't hold its shape."
+    },
+    {
+      "title": "Smush",
+      "text": "Potatoes first, then broccoli, into a rough mash. Leave some texture; a purée goes gluey."
+    },
+    {
+      "title": "Cook the alliums",
+      "text": "Olive oil in a pan over medium. Onion, garlic, leek, scallion and cilantro together until soft and fragrant, 5–6 minutes. Don't let the garlic brown."
+    },
+    {
+      "title": "Combine",
+      "text": "Potato and broccoli in a large bowl. Fold in the cooked alliums, both cheeses, paprika and salt. Taste now — once they're shaped it's too late to correct the seasoning."
+    },
+    {
+      "title": "Shape",
+      "text": "About 2 tablespoons per medallion, formed into rounds roughly an inch thick. Thin muffin shape, not flat patties — the height keeps the inside soft while the outside crisps. Pressing them thinner dries the middle out."
+    },
+    {
+      "title": "Bake",
+      "text": "15–18 minutes, flipping at 8. Loosen each one with a thin spatula before turning — parchment sets the bottom more slowly than a bare pan, and rushing the flip is how they tear. Done when both faces are golden and the edges have crisped."
+    }
+  ],
+  "notes": [
+    "The cheese as written is the original mozzarella and swiss. My preference is 1 cup of cheddar in place of both — sharper, and it browns harder on the outside.",
+    "No egg or breadcrumb in here. Potato starch and melted cheese do all the binding, which is why draining the vegetables properly matters more than it usually would.",
+    "Leek is optional but worth it — sweeter than the onion, and it rounds out the allium mix.",
+    "Nutrition is an estimate. Baby potato weights vary enough to move these figures by 20% either way."
+  ],
+  "updated": "2026-08-16"
+}
