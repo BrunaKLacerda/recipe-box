@@ -361,3 +361,35 @@ a:focus-visible{outline:2px solid var(--herb);outline-offset:3px;border-radius:2
   .cols .ing{position:static}
   .cols{grid-template-columns:15rem 1fr}
 }
+/* ---------- language toggle ---------- */
+.head-inner{
+  display:flex;
+  gap:1.5rem;
+  align-items:flex-start;
+  justify-content:space-between;
+}
+.lang-toggle{
+  font-family:var(--mono);
+  font-size:0.66rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  padding:0.4rem 0.8rem;
+  border:1px solid var(--rule);
+  border-radius:100px;
+  background:transparent;
+  color:var(--stone);
+  cursor:pointer;
+  flex:none;
+  margin-top:0.35rem;
+}
+.lang-toggle:hover{border-color:var(--chive);color:var(--herb-deep)}
+.lang-toggle:focus-visible{outline:2px solid var(--herb);outline-offset:2px}
+
+/* bigger kitchen line, as requested */
+.site-head .eyebrow{
+  font-size:clamp(0.85rem,2.6vw,1.05rem);
+  letter-spacing:0.2em;
+  color:var(--herb);
+}
+
+@media print{ .lang-toggle{display:none} }
