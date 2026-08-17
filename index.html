@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe box</title>
+<meta name="description" content="A small collection of high-protein recipes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <p class="eyebrow">Bruna's kitchen</p>
+    <h1>Recipe box</h1>
+    <p class="tagline">Things worth making twice. Mostly high-protein, mostly built out of whatever's already in the fridge.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls">
+    <label class="visually-hidden" for="search">Search recipes</label>
+    <input id="search" type="search" placeholder="Search recipes or ingredients…" autocomplete="off">
+    <div class="tagbar" id="tagbar"></div>
+  </div>
+
+  <ul class="cards" id="list">
+    <li class="status">Loading…</li>
+  </ul>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Nutrition figures are approximate.</p>
+  </div>
+</footer>
+
+<style>
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+</style>
+<script src="assets/app.js"></script>
+</body>
+</html>

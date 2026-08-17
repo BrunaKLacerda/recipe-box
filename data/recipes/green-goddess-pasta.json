@@ -1,0 +1,79 @@
+{
+  "id": "green-goddess-pasta",
+  "title": "Creamy Green Pasta with Tofu & Cottage Cheese",
+  "kicker": "Weeknight dinner",
+  "lede": "Blanched greens, silken tofu and cottage cheese blended into a sauce that behaves like cream and eats like a vegetable. Seven servings means dinner plus most of the week's lunches.",
+  "tags": ["pasta", "high-protein", "meal prep", "vegetarian"],
+  "servings": 7,
+  "time": "40 min",
+  "keeps": "4 days",
+  "nutrition": {
+    "Calories": "~406",
+    "Protein": "26 g",
+    "Carbs": "47 g",
+    "Fiber": "7 g",
+    "Fat": "13 g"
+  },
+  "ingredients": [
+    {
+      "group": "The sauce",
+      "items": [
+        { "qty": "454 g", "item": "silken tofu, drained" },
+        { "qty": "1½ cups", "item": "low-fat cottage cheese (340 g)" },
+        { "qty": "1 bunch", "item": "broccoli, cut into florets" },
+        { "qty": "3", "item": "large handfuls spinach" },
+        { "qty": "1 cup", "item": "frozen peas" },
+        { "qty": "¼ cup", "item": "fresh basil" },
+        { "qty": "⅓ cup", "item": "pine nuts" },
+        { "qty": "⅓ cup", "item": "grated parmesan" },
+        { "qty": "3", "item": "garlic cloves" },
+        { "qty": "1", "item": "small onion, diced (optional)" },
+        { "qty": "2 tbsp", "item": "olive oil" },
+        { "qty": "—", "item": "red chili flakes, salt, black pepper" }
+      ]
+    },
+    {
+      "group": "Everything else",
+      "items": [
+        { "qty": "400 g", "item": "Rummo Protein Maxima pasta (1 box)" },
+        { "qty": "1 cup", "item": "reserved pasta water" }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "title": "Blanch the greens",
+      "text": "Boil the broccoli florets for a couple of minutes, adding the spinach and peas for the final minute. Move everything straight into an ice bath. The shock is what keeps the sauce bright green instead of army green."
+    },
+    {
+      "title": "Build the aromatics",
+      "text": "Heat the olive oil and sauté the garlic, onion and chili flakes until soft and fragrant. Add the basil and all the pine nuts and cook another minute, until the basil wilts and the nuts smell toasty."
+    },
+    {
+      "title": "Cook the pasta",
+      "text": "Boil in well-salted water until al dente. Reserve a full cup of pasta water before draining — this is the whole technique, don't forget it."
+    },
+    {
+      "title": "Blend the sauce",
+      "text": "Drained greens, cottage cheese, tofu, the basil and pine nut mixture, parmesan, salt, pepper and ½ cup of pasta water into the blender. Run it until completely creamy with no flecks left. Taste now: it should be a little too salty and a little too sharp, because the pasta will mute it."
+    },
+    {
+      "title": "Toss off the heat",
+      "text": "Return the drained pasta to the pot with the burner off, pour in the green sauce and toss until every noodle is coated. Add more pasta water a splash at a time if it tightens. Keep it off the heat — cottage cheese and tofu both split if you let the sauce bubble."
+    },
+    {
+      "title": "Adjust",
+      "text": "Taste and correct: more salt if it's dull, more lemon or chili if it's flat, more pasta water if it's claggy."
+    },
+    {
+      "title": "Finish",
+      "text": "Top with extra parmesan, chili flakes and a crack of black pepper."
+    }
+  ],
+  "notes": [
+    "The sauce thickens noticeably in the fridge. Loosen leftovers with a spoon of water and reheat gently, or eat at room temperature.",
+    "Rummo Protein Maxima is doing a lot of the 26 g. Regular semolina pasta drops it to roughly 19 g per serving.",
+    "Blend longer than feels necessary. Undermixed cottage cheese leaves a grain in the sauce that no amount of pasta water will fix."
+  ],
+  "updated": "2026-08-16"
+}

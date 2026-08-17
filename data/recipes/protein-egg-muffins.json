@@ -1,0 +1,70 @@
+{
+  "id": "protein-egg-muffins",
+  "title": "Broccoli & Cottage Cheese Protein Egg Muffins",
+  "kicker": "Make-ahead breakfast",
+  "lede": "The cottage cheese is what makes these fluffy instead of rubbery — it holds water in the custard so they stay tender for days. Twelve muffins is a work week.",
+  "tags": ["breakfast", "high-protein", "meal prep", "vegetarian"],
+  "servings": 12,
+  "serving_label": "muffins",
+  "time": "35 min",
+  "keeps": "5 days",
+  "nutrition": {
+    "Calories": "~90",
+    "Protein": "10 g",
+    "Per": "1 muffin"
+  },
+  "ingredients": [
+    {
+      "group": "",
+      "items": [
+        { "qty": "1½ cups", "item": "liquid egg whites" },
+        { "qty": "4", "item": "large eggs" },
+        { "qty": "1 cup", "item": "cottage cheese" },
+        { "qty": "1 cup", "item": "shredded mozzarella, divided" },
+        { "qty": "1½ cups", "item": "broccoli florets, finely chopped" },
+        { "qty": "1", "item": "red bell pepper, diced small" },
+        { "qty": "1 tsp", "item": "garlic powder" },
+        { "qty": "½ tsp", "item": "onion powder" },
+        { "qty": "½ tsp", "item": "salt" },
+        { "qty": "¼ tsp", "item": "black pepper" },
+        { "qty": "¼ tsp", "item": "red pepper flakes" }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "title": "Heat the oven",
+      "text": "375°F. Grease a 12-cup muffin tin generously, sides included — egg sticks aggressively. Silicone liners work well; paper liners do not."
+    },
+    {
+      "title": "Precook the vegetables",
+      "text": "Microwave the broccoli and diced pepper together with a splash of water for 2 minutes, then drain and press dry with a paper towel. Skip this and the muffins weep."
+    },
+    {
+      "title": "Blend the base",
+      "text": "Egg whites, whole eggs and cottage cheese in the blender for 30 seconds, until completely smooth and slightly frothy."
+    },
+    {
+      "title": "Season and fold",
+      "text": "Whisk in all the spices, then fold in the dried vegetables and three-quarters of the mozzarella by hand."
+    },
+    {
+      "title": "Fill and top",
+      "text": "Fill each cup about three-quarters full — they puff dramatically and settle as they cool. Scatter the reserved mozzarella over the tops."
+    },
+    {
+      "title": "Bake",
+      "text": "22–25 minutes, until the centers are set and a knife comes out clean. The tops should be barely golden."
+    },
+    {
+      "title": "Rest before removing",
+      "text": "Five minutes in the pan, then run a thin knife around each edge and lift. Pulling them hot is how they tear."
+    }
+  ],
+  "notes": [
+    "Keep total vegetables at or under 2½ cups. Past that there's more water than the egg can hold and they never firm up.",
+    "Freeze up to 2 months. From frozen, 60–90 seconds in the microwave.",
+    "To push protein higher, trade one whole egg for another ½ cup of whites — drops about 40 calories and keeps the protein flat."
+  ],
+  "updated": "2026-08-16"
+}

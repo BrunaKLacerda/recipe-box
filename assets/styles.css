@@ -1,0 +1,358 @@
+/* ============================================
+   Recipe box — shared styles
+   Palette and type follow the printed book:
+   herb green, curd white, egg-yolk accent.
+   ============================================ */
+
+:root{
+  --ink:#16211A;
+  --herb-deep:#2E5E42;
+  --herb:#5E8C4E;
+  --chive:#9BBE6F;
+  --curd:#F1F5EC;
+  --paper:#FCFDFA;
+  --yolk:#E5A93C;
+  --stone:#7C8A7E;
+  --rule:#DDE4D6;
+
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Newsreader",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+
+  --pad:clamp(1.25rem,5vw,4rem);
+  --measure:38rem;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:clamp(1rem,0.96rem + 0.2vw,1.125rem);
+  line-height:1.65;
+}
+
+.wrap{max-width:64rem;margin:0 auto;padding:0 var(--pad)}
+.wrap-narrow{max-width:52rem;margin:0 auto;padding:0 var(--pad)}
+
+a{color:var(--herb-deep)}
+a:focus-visible{outline:2px solid var(--herb);outline-offset:3px;border-radius:2px}
+
+.eyebrow{
+  font-family:var(--mono);
+  font-size:0.68rem;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--stone);
+  margin:0;
+}
+
+/* ---------- site header ---------- */
+.site-head{
+  background:var(--curd);
+  border-bottom:1px solid var(--rule);
+  padding:clamp(2rem,6vw,3.5rem) 0 clamp(1.75rem,5vw,2.75rem);
+}
+.site-head h1{
+  font-family:var(--display);
+  font-weight:800;
+  font-size:clamp(2.25rem,8vw,4rem);
+  line-height:1;
+  letter-spacing:-0.04em;
+  margin:1.25rem 0 0.65rem;
+  color:var(--herb-deep);
+}
+.site-head p.tagline{
+  margin:0;
+  max-width:34ch;
+  color:#33413A;
+  font-size:1.05em;
+}
+
+/* ---------- back link ---------- */
+.backlink{
+  display:inline-block;
+  font-family:var(--mono);
+  font-size:0.7rem;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--stone);
+  text-decoration:none;
+  padding:1.5rem 0 0;
+}
+.backlink:hover,.backlink:focus-visible{color:var(--herb-deep)}
+
+/* ---------- controls ---------- */
+.controls{
+  padding:clamp(1.5rem,4vw,2.25rem) 0;
+  border-bottom:1px solid var(--rule);
+  display:flex;
+  flex-wrap:wrap;
+  gap:1rem;
+  align-items:center;
+  justify-content:space-between;
+}
+#search{
+  font-family:var(--body);
+  font-size:1rem;
+  padding:0.6rem 0.9rem;
+  border:1px solid var(--rule);
+  border-radius:2px;
+  background:var(--paper);
+  color:var(--ink);
+  min-width:min(100%,18rem);
+  flex:1 1 14rem;
+}
+#search:focus{outline:2px solid var(--herb);outline-offset:1px;border-color:transparent}
+#search::placeholder{color:var(--stone)}
+
+.tagbar{display:flex;flex-wrap:wrap;gap:0.4rem}
+.tagbar button{
+  font-family:var(--mono);
+  font-size:0.66rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  padding:0.4rem 0.7rem;
+  border:1px solid var(--rule);
+  border-radius:100px;
+  background:transparent;
+  color:var(--stone);
+  cursor:pointer;
+}
+.tagbar button:hover{border-color:var(--chive);color:var(--herb-deep)}
+.tagbar button[aria-pressed="true"]{
+  background:var(--herb-deep);
+  border-color:var(--herb-deep);
+  color:var(--curd);
+}
+.tagbar button:focus-visible{outline:2px solid var(--herb);outline-offset:2px}
+
+/* ---------- recipe list ---------- */
+.cards{
+  list-style:none;
+  margin:0;
+  padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,8vw,5rem);
+}
+.cards li{border-bottom:1px solid var(--rule)}
+.cards a{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:0.5rem 2rem;
+  padding:clamp(1.35rem,4vw,2rem) 0;
+  text-decoration:none;
+  color:inherit;
+}
+@media(min-width:44rem){
+  .cards a{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+}
+.cards a:hover .card-title,
+.cards a:focus-visible .card-title{color:var(--herb)}
+.card-kicker{
+  font-family:var(--mono);
+  font-size:0.63rem;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--herb);
+  margin:0 0 0.4rem;
+}
+.card-title{
+  font-family:var(--display);
+  font-weight:700;
+  font-size:clamp(1.35rem,3.5vw,1.85rem);
+  line-height:1.12;
+  letter-spacing:-0.03em;
+  margin:0 0 0.4rem;
+  max-width:22ch;
+}
+.card-lede{
+  margin:0;
+  color:#4A5A50;
+  font-size:0.95em;
+  max-width:52ch;
+}
+.card-meta{
+  font-family:var(--mono);
+  font-size:0.7rem;
+  color:var(--stone);
+  white-space:nowrap;
+  display:flex;
+  gap:1.1rem;
+}
+.card-meta b{color:var(--herb-deep);font-weight:600}
+
+.empty{
+  padding:3rem 0;
+  color:var(--stone);
+  font-family:var(--mono);
+  font-size:0.85rem;
+}
+
+/* ---------- single recipe ---------- */
+.recipe-head{padding:clamp(1.5rem,4vw,2.5rem) 0 0}
+.recipe-head h1{
+  font-family:var(--display);
+  font-weight:800;
+  font-size:clamp(2rem,6vw,3.4rem);
+  line-height:1.02;
+  letter-spacing:-0.04em;
+  margin:0.9rem 0 0.8rem;
+  max-width:18ch;
+}
+.lede{
+  font-size:1.08em;
+  line-height:1.55;
+  max-width:var(--measure);
+  margin:0 0 1.75rem;
+  color:#33413A;
+}
+
+.stats{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 clamp(1.4rem,4vw,2.75rem);
+  padding:0.9rem 0;
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  margin:0 0 2.25rem;
+  font-family:var(--mono);
+}
+.stat{padding:0.35rem 0}
+.stat b{display:block;font-size:1.02rem;font-weight:600;letter-spacing:-0.01em}
+.stat span{
+  display:block;
+  font-size:0.6rem;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--stone);
+}
+.stat.hero b{color:var(--herb-deep)}
+
+.cols{
+  display:grid;
+  gap:clamp(1.75rem,5vw,3.5rem);
+  grid-template-columns:minmax(0,1fr);
+  align-items:start;
+  padding-bottom:clamp(2rem,6vw,3.5rem);
+}
+@media(min-width:52rem){
+  .cols{grid-template-columns:17rem minmax(0,1fr)}
+  .cols .ing{position:sticky;top:1.5rem}
+}
+
+.ing h2,.method h2{
+  font-family:var(--mono);
+  font-size:0.65rem;
+  font-weight:600;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--stone);
+  margin:0 0 1rem;
+  padding-bottom:0.6rem;
+  border-bottom:1px solid var(--rule);
+}
+.ing ul{list-style:none;margin:0;padding:0}
+.ing li{
+  padding:0.42rem 0;
+  border-bottom:1px dotted var(--rule);
+  font-size:0.97em;
+  line-height:1.45;
+  display:flex;
+  gap:0.6rem;
+}
+.ing li q{
+  font-family:var(--mono);
+  font-size:0.82em;
+  font-weight:500;
+  color:var(--herb-deep);
+  flex:none;
+  min-width:4.4rem;
+  quotes:none;
+  padding-top:0.15em;
+}
+.ing .group{
+  font-family:var(--mono);
+  font-size:0.6rem;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--herb);
+  padding:1.2rem 0 0.3rem;
+  border-bottom:none;
+  display:block;
+}
+.ing .group:first-child{padding-top:0}
+
+.method ol{margin:0;padding:0;list-style:none;counter-reset:step}
+.method ol li{
+  counter-increment:step;
+  position:relative;
+  padding:0 0 1.35rem 2.6rem;
+  max-width:var(--measure);
+}
+.method ol li::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;left:0;top:0.18em;
+  font-family:var(--mono);
+  font-size:0.72rem;
+  font-weight:600;
+  color:var(--chive);
+}
+.method ol li strong{
+  font-family:var(--display);
+  font-weight:600;
+  letter-spacing:-0.01em;
+}
+.method ol li:last-child{padding-bottom:0}
+
+.note{
+  margin:2.25rem 0 0;
+  padding:1.15rem 1.35rem;
+  background:var(--curd);
+  border-left:3px solid var(--yolk);
+  max-width:var(--measure);
+  font-size:0.96em;
+}
+.note b{
+  font-family:var(--mono);
+  font-size:0.62rem;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--stone);
+  display:block;
+  margin-bottom:0.5rem;
+}
+.note ul{margin:0;padding-left:1.1rem}
+.note li{margin-bottom:0.6rem}
+.note li:last-child{margin-bottom:0}
+
+/* ---------- footer ---------- */
+.site-foot{
+  border-top:1px solid var(--rule);
+  padding:clamp(2rem,5vw,3rem) 0 clamp(2.5rem,7vw,4rem);
+  font-family:var(--mono);
+  font-size:0.7rem;
+  line-height:1.9;
+  color:var(--stone);
+}
+
+/* ---------- loading / error ---------- */
+.status{
+  padding:4rem 0;
+  font-family:var(--mono);
+  font-size:0.8rem;
+  color:var(--stone);
+}
+.status.error{color:#8C3A2E}
+
+@media print{
+  body{background:#fff}
+  .site-head,.controls,.backlink,.site-foot,.tagbar,#search{display:none}
+  .cols .ing{position:static}
+  .cols{grid-template-columns:15rem 1fr}
+}
