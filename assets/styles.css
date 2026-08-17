@@ -60,6 +60,11 @@ a:focus-visible{outline:2px solid var(--herb);outline-offset:3px;border-radius:2
   border-bottom:1px solid var(--rule);
   padding:clamp(2rem,6vw,3.5rem) 0 clamp(1.75rem,5vw,2.75rem);
 }
+.site-head .eyebrow{
+  font-size:clamp(0.85rem,2.6vw,1.05rem);
+  letter-spacing:0.2em;
+  color:var(--herb);
+}
 .site-head h1{
   font-family:var(--display);
   font-weight:800;
