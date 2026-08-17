@@ -1,0 +1,75 @@
+{
+  "id": "sticky-sesame-tofu",
+  "title": "Sticky Sesame Tofu",
+  "kicker": "Weeknight dinner",
+  "lede": "Crumbled by hand instead of cubed, so there are more ragged edges to crisp and more surface for the glaze to cling to. The boil is the step people skip and shouldn't — it's what pulls the water out.",
+  "tags": ["dinner", "high-protein", "vegetarian", "air fryer"],
+  "servings": 2,
+  "time": "35 min",
+  "keeps": "3 days",
+  "nutrition": {
+    "Calories": "~330",
+    "Protein": "22 g",
+    "Carbs": "24 g",
+    "Fat": "17 g",
+    "Per": "1 serving"
+  },
+  "ingredients": [
+    {
+      "group": "The tofu",
+      "items": [
+        { "qty": "1 block", "item": "extra-firm tofu" },
+        { "qty": "1 tbsp", "item": "olive oil" },
+        { "qty": "1 tsp", "item": "garlic powder" },
+        { "qty": "½ tsp", "item": "salt" }
+      ]
+    },
+    {
+      "group": "The sauce",
+      "items": [
+        { "qty": "3 tbsp", "item": "soy sauce" },
+        { "qty": "2½ tbsp", "item": "maple syrup" },
+        { "qty": "1 tsp", "item": "white vinegar" },
+        { "qty": "1 tsp", "item": "sesame oil" },
+        { "qty": "1 tbsp", "item": "sesame seeds" },
+        { "qty": "2", "item": "garlic cloves, minced" },
+        { "qty": "2", "item": "green onions, sliced" },
+        { "qty": "½ tbsp", "item": "cornstarch" },
+        { "qty": "—", "item": "splash of water" }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "title": "Crumble and boil",
+      "text": "Crumble the tofu by hand into rough, uneven pieces — the irregular edges are what crisp. Boil in salted water 5 minutes, then drain well. If your tofu is already pressed, skip the boil; both do the same job of pulling water out so the crumbles crisp instead of steam."
+    },
+    {
+      "title": "Season",
+      "text": "Toss the drained crumbles with olive oil, garlic powder and salt until evenly coated."
+    },
+    {
+      "title": "Air fry",
+      "text": "390°F for 15–20 minutes, shaking halfway. Shaking matters more with crumbles than cubes — the pieces are uneven, and without it the small bits scorch while the larger ones stay pale. Done when the edges are deep golden and audibly crisp."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Soy sauce, maple syrup, vinegar, sesame oil, sesame seeds, garlic and green onion in a pan over medium. Bring to a simmer. Taste here: it should read a little too salty and sharp, because the tofu will mute it."
+    },
+    {
+      "title": "Thicken",
+      "text": "Once it's simmering, add the cornstarch and a splash of water. It goes from thin to glossy in under a minute. It has to actually reach a simmer to thicken — pulled early it stays watery."
+    },
+    {
+      "title": "Toss and finish",
+      "text": "Add the crisped tofu and simmer 2 minutes, tossing to coat. Two minutes is the limit — longer and the crisp you just spent twenty minutes building goes soft."
+    }
+  ],
+  "notes": [
+    "Pressed tofu makes the boil unnecessary. Skipping both gives you soft tofu with a wet interior no matter how long the air fryer runs.",
+    "For a looser glaze, drop the cornstarch to 1 tsp.",
+    "The soy-to-maple ratio slightly favors soy to keep it savory. Equal parts makes it noticeably sweeter.",
+    "Nutrition is an estimate and depends on your tofu brand — blocks range from about 40 to 50 g of protein."
+  ],
+  "updated": "2026-08-16"
+}
